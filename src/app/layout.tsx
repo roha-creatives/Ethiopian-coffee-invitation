@@ -36,7 +36,7 @@ const ethiopic = localFont({
 const SITE = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 const TITLE = "You're invited · The First Pour · Ethiopian Coffee by Hanan Tarq";
 const DESCRIPTION =
-  "Join us on Saturday, December 5, 2026 at 4 PM at Friendship Park, Phase Two, Addis Ababa, for the unveiling of Ethiopian Coffee by Hanan Tarq. ኑ ቡና ጠጡ.";
+  "Join us on Saturday, December 5, 2026 at 3 PM at Friendship Park, Phase Two, Addis Ababa, for the unveiling of Ethiopian Coffee by Hanan Tarq. ኑ ቡና ጠጡ.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),

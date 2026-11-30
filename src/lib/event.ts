@@ -73,22 +73,22 @@ export const EVENT: EventContent = {
   ],
   aboutLabel: "The invitation",
   aboutText:
-    "On Saturday, December 5 at 4 PM, join us at Friendship Park, Phase Two, Addis Ababa, for the unveiling of Ethiopian Coffee by Hanan Tarq, and share the very first cup with us under the open sky.",
+    "On Saturday, December 5 at 3 PM, join us at Friendship Park, Phase Two, Addis Ababa, for the unveiling of Ethiopian Coffee by Hanan Tarq, and share the very first cup with us under the open sky.",
   aboutPills: ["From the jebena", "Into the sini", "Under the open sky"],
   marquee: ["Fresh from the jebena", "ኑ ቡና ጠጡ", "First sip, first story", "See you on December 5"],
-  startsAt: "2026-12-05T16:00:00+03:00",
-  endsAt: "2026-12-05T19:00:00+03:00", // ASSUMPTION — end time not given
+  startsAt: "2026-12-05T15:00:00+03:00",
+  endsAt: "2026-12-05T19:00:00+03:00", // confirmed by the client: ends at 7 PM
   dateLong: "Saturday, December 5, 2026",
-  dateShort: "Dec 5 · 4 PM",
-  timeLabel: "4:00 PM",
-  ethDate: "ቅዳሜ ህዳር 26 ቀን 2019 ዓ.ም · ከቀኑ 10 ሰዓት",
+  dateShort: "Dec 5 · 3 PM",
+  timeLabel: "3:00 PM",
+  ethDate: "ቅዳሜ ህዳር 26 ቀን 2019 ዓ.ም · ከቀኑ 9 ሰዓት",
   venue: {
     name: "Friendship Park, Phase Two",
     city: "Addis Ababa",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Friendship+Park+Addis+Ababa",
   },
-  rsvpDeadline: "December 5 at 4 PM",
-  rsvpClosesAt: "2026-12-05T16:00:00+03:00", // same as the start of the program
+  rsvpDeadline: "December 5 at 3 PM",
+  rsvpClosesAt: "2026-12-05T15:00:00+03:00", // same as the start of the program
   signs: { left: "/event/sign-left.webp", right: "/event/sign-right.webp" },
   card: "/event/card.webp",
   brand: {
@@ -106,15 +106,15 @@ export const EVENT: EventContent = {
     { src: "/products/bags-all.webp", alt: "The Ethiopian Coffee range, navy and white bags together" },
   ],
   program: [
-    { time: "4:00 PM", title: ["The first", "cup"], icon: "jebena",
+    { time: "3:00 PM", title: ["The first", "cup"], icon: "jebena",
       note: "Coffee poured from the jebena into a sini, shared under the open sky." },
-    { time: "4:30 PM", title: ["Origins", "side by side"], icon: "cups",
+    { time: "3:45 PM", title: ["Origins", "side by side"], icon: "cups",
       note: "Taste coffees from different Ethiopian origins — fragrance, sweetness, finish." },
-    { time: "5:15 PM", title: ["Meet the", "baristas"], icon: "barista",
+    { time: "4:30 PM", title: ["Meet the", "baristas"], icon: "barista",
       note: "The people behind our signature drinks." },
-    { time: "5:45 PM", title: ["Served", "chilled"], icon: "ice",
+    { time: "5:15 PM", title: ["Served", "chilled"], icon: "ice",
       note: "What happens when Ethiopian coffee is served cold." },
-    { time: "6:15 PM", title: ["The surprise", "pour"], icon: "mystery",
+    { time: "6:00 PM", title: ["The surprise", "pour"], icon: "mystery",
       note: "Take the first sip, tell us what you taste, then hear the story." },
   ],
   // Amharic coffee proverbs (headline) with a short English meaning
